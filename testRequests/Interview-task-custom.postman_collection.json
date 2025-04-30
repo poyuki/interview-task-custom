@@ -1,0 +1,108 @@
+{
+	"info": {
+		"_postman_id": "11d02b70-a597-4487-8d95-69b2f613e750",
+		"name": "Interview-task-custom",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "13046140",
+		"_collection_link": "https://red-resonance-66896.postman.co/workspace/tao~0f1851b5-01a8-4c21-936e-61988af15806/collection/13046140-11d02b70-a597-4487-8d95-69b2f613e750?action=share&source=collection_link&creator=13046140"
+	},
+	"item": [
+		{
+			"name": "Create",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"customerName\": \"John Doe\",\n  \"customerEmail\": \"john.doe@mail.mail\",\n  \"productLines\": [\n    {\n      \"name\": \"name\",\n      \"price\": 1,\n      \"quantity\": 1\n    }\n  ]\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8001/invoice",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8001",
+					"path": [
+						"invoice"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "View",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8001/invoice/8bfa821f-2fb4-463d-99f9-954d7ac86997",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8001",
+					"path": [
+						"invoice",
+						"8bfa821f-2fb4-463d-99f9-954d7ac86997"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Send",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8001/invoice/8bfa821f-2fb4-463d-99f9-954d7ac86997/send",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8001",
+					"path": [
+						"invoice",
+						"8bfa821f-2fb4-463d-99f9-954d7ac86997",
+						"send"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Hook",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8001/notification/hook/delivered/8bfa821f-2fb4-463d-99f9-954d7ac86997",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8001",
+					"path": [
+						"notification",
+						"hook",
+						"delivered",
+						"8bfa821f-2fb4-463d-99f9-954d7ac86997"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
