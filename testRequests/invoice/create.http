@@ -1,0 +1,14 @@
+POST http://localhost:8001/invoice
+Content-Type: application/json
+
+{
+  "customerName": "John Doe",
+  "customerEmail": "john.doe@mail.mail",
+  "productLines": [
+    {
+      "name": "name",
+      "price": 1,
+      "quantity": 0
+    }
+  ]
+}
