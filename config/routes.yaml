@@ -1,0 +1,20 @@
+get_invoice:
+    path: 'invoice/{id}'
+    methods: GET
+    controller: App\Invoice\Infrastructure\Http\Controller\ViewAction
+
+create_invoice:
+    path: 'invoice'
+    methods: POST
+    controller: App\Invoice\Infrastructure\Http\Controller\CreateAction
+
+
+send_invoice:
+    path: 'invoice/{id}/send'
+    methods: PUT
+    controller: App\Invoice\Infrastructure\Http\Controller\SendAction
+
+delivery_hoot:
+    path: '/notification/hook/{action}/{reference}'
+    methods: Get
+    controller: App\Notification\Infrastructure\Http\Controller\HookAction
