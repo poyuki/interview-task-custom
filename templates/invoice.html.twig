@@ -1,0 +1,9 @@
+<h1>Dear {{ customerName }}</h1>
+<p>We are sending you an invoice for the following product lines:</p>
+<ul>
+    {% for productLine in productLines %}
+        <li>
+            {{ productLine['name'] }} with price {{ productLine['price'] }} and quantity {{ productLine['quantity'] }}
+        </li>
+    {% endfor %}
+</ul>
